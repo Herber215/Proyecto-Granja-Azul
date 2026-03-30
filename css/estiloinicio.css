@@ -1,0 +1,149 @@
+.contenedorprincipal{
+	width: 100%;
+	background-color: whitesmoke;
+	margin-top: 250px;
+}
+
+.slider{
+	width: 100%;
+	height: 550px;
+}
+
+.slider img{
+	width: 100%;
+	height: 550px;
+}
+
+/*ESTILOS DE LA SEGUNDA SECCION LOCALES*/
+
+.locales{
+	background-color: #E3E3E3;/*Color gris*/
+	width: 100%;
+	height: 900px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.claselocales{
+	/*background-color: red;*/
+	width: 780px;
+	height: 250px;
+	margin: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 35px;
+}
+
+/*El termino nth-child significa el hijo n esimo en inglés para especificar que se selecciona el segundo hijo dentro de su elemento padre*/
+
+/*.claselocales:nth-child(2) {
+  flex-direction: row-reverse;
+}*/
+
+.restaurant img{
+	width: 350px;
+	height: 250px;
+}
+
+.titulo{
+	font-size: 18px;
+	color: rgba(0, 51, 108, 1);
+}
+
+.subtitulo{
+	font-family: Pristina;
+	font-size: 36px;
+	color: rgba(0, 51, 108, 1);
+}
+
+.description{
+	font-size: 15px;
+	text-align: justify;
+}
+
+/*ESTILOS DE LA TERCERA SECCION GALERIA DE IMAGENES PRIMER CONTENEDOR(TITULO)*/
+
+#galeria{
+	width: 100%;
+	height: 500px;
+	/*background-color: greenyellow;*/
+	display: flex;
+	flex-direction: column;
+}
+
+#titulogaleria{
+	width: 100%;
+	height: 100px;
+	/*background-color: gray;*/
+	color: rgba(0, 51, 108, 1);
+	font-size: 20px;
+	font-weight: 600;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+
+#titulogaleria a{
+	color: inherit;
+	text-decoration: none;
+}
+
+#titulogaleria a:hover {
+	color: #BCDB00;
+}
+
+/*ESTILOS DE LA GALERIA*/
+
+.fotosgaleria{
+	width: 100%;
+	height: 350px;
+	/*background-color: yellow;*/
+	display: flex;
+	overflow-x: auto;
+	gap: 10px;
+	scroll-behavior: smooth;
+	anchor-name: --carousel;
+	scroll-snap-type: x mandatory;
+}
+
+.fotosgaleria::-webkit-scrollbar{
+	display: none;
+}
+
+.fotosgaleria::scroll-button(right), .fotosgaleria::scroll-button(left){
+	width: 60px;
+	height: 60px;
+	content: '>';
+	border: none;
+	background-color: black;
+	font-size: 20px;
+	color: white;
+	border-radius: 50%;
+	cursor: pointer;
+	position: fixed;
+	position-anchor: --carousel;
+	position-area: right center;
+	translate: -50%;
+}
+
+.fotosgaleria::scroll-button(left){
+	content: '<';
+	position-area: left center;
+	translate: 50%;
+}
+
+.fotosgaleria::scroll-button(right):disabled, .fotosgaleria::scroll-button(left):disabled{
+	opacity: 0.5;
+	cursor: auto;
+}
+
+.fotosgaleria img{
+	width: 19%;
+	height: 100%;
+	flex-shrink: 0;
+	scroll-snap-align: start;
+}

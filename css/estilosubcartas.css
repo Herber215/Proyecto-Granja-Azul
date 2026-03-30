@@ -1,0 +1,45 @@
+.contenedorprincipal{
+	width: 100%;
+	height: 350px;
+	background-color: #E8E6E6;
+	margin-top: 250px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+}
+
+.cartassanisidro{
+	width: 300px;
+	height: 170px;
+	/*background-color: yellow;*/
+	margin-top: 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 12px;
+}
+
+.cartas img{
+	width: 40px;
+	height: 40px;
+}
+
+.cartas{
+	height: 45px;
+	background-color: rgba(0, 51, 108, 1);
+	color: white;
+	font-size: 17px;
+	padding: 3px 20px;
+	text-decoration: none;
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	transition: background-color 0.5s ease;
+}
+
+.cartas:hover{
+	background-color: #A1A6A4;
+}

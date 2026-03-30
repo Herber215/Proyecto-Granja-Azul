@@ -1,0 +1,74 @@
+*{
+	margin: 0px;
+	padding: 0px;
+}
+
+#contenedor{
+	height: 200px;
+	width: 100%;
+	background-color: rgba(0, 51, 108, 1);
+}
+
+#redes{
+	color: white;
+	float: left;
+	padding: 5px;
+	font-size: 13px;
+	margin-top: 30px;
+	margin-left: 80px;
+	line-height: 2;
+}
+
+.social-icons .fa-brands{
+	color: white;
+	font-size: 20px;
+}
+
+#suscribete{
+	color: white;
+	float: left;
+	margin: 20px;
+	margin-left: 60px;
+	padding: 5px;
+	line-height: 1.2; /*El line-height nos ayudara a controlar el espaciado entre parrafos de un mismo contenedor*/
+}
+
+#texto-cursiva{
+	font-family: Pristina;
+	font-size: 40px;
+}
+
+#texto-normal{
+	font-size: 15px;
+}
+
+#btn-suscribete{
+	background-color: white;
+	color: rgba(0, 51, 108, 1);
+	padding: 8px;
+	font-weight: bold;
+}
+
+#politicas{
+	float: right;
+	margin-top: 20px;
+	padding-right: 80px;
+	font-size: 18px;
+	display: flex;
+	flex-direction: column;
+}
+
+.btn-politicas{
+	background-color: transparent;
+	color: white;
+	border: none;
+	text-decoration: none;
+}
+
+#linea-footer{
+	width: 95%;
+	height: 1px;
+	background-color: white;
+	clear: both; /*Esta linea le dice al objeto que se coloque debajo de todos los elementos flotados*/
+	margin: auto;
+}

@@ -1,0 +1,125 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+
+.contenedorheader{
+	width: 100%;
+	height: 250px;
+	background-color: red;
+	display: flex;
+	flex-direction: column;
+	position: fixed;
+	top: 0;
+	left: 0;
+	z-index: 1000;
+}
+
+header{
+	width: 100%;
+	height: 85%;
+	background-color: rgba(0, 51, 108, 1);
+	display: flex;
+}
+
+nav{
+	width: 100%;
+	height: 15%;
+	display: flex;
+}
+
+.fondo{
+	width: 100%;
+	height: 100%;
+	background: url(../IMAGENES/NAVBAR/fondonav.avif);
+}
+
+nav ul{
+	margin-top: 10px;
+	display: flex;
+	justify-content: center;
+	gap: 100px;
+}
+
+.deliveryheader{
+	width: 35%;
+	height: 100%;
+	/*background-color: lightblue;*/
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.btndelivery{
+	width: 190px;
+	height: 40px;
+	border-radius: 5px;
+	background-color: white;
+	border: none;
+	color: rgba(0, 51, 108, 1);
+	font-weight: 600;
+	transition: background-color 0.8s ease;
+}
+
+.btndelivery:hover{
+	background-color: #112F4D;
+	color: white;
+}
+
+.logo{
+	width: 30%;
+	height: 100%;
+	/*background-color: orange;*/
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.logo img{
+	width: 30%;
+	height: 60%;
+}
+
+.botonesheader{
+	width: 35%;
+	height: 100%;
+	/*background-color: yellow;*/
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.btnreservas{
+	width: 100px;
+	height: 60px;
+	border-radius: 5px;
+	color: white;
+	border: 2px solid white;
+	background-color: transparent;
+	transition: border-color 0.8s ease;
+}
+
+.btnreservas:hover{
+	border-color: black;
+}
+
+.listamenu{
+	list-style: none;/*Usamos list style para determinar el tipo de viñetas a usar, en este caso none porque no queremos ninguno*/
+	font-family: Bahnschrift Condensed;
+}
+
+.listamenu a{
+	color: rgba(0, 51, 108, 1);
+	font-size: 17px;
+	text-decoration: none;
+}
+
+.listamenu a:hover{
+	color: #997643;
+}
+
+.listamenu a.active {
+	color: #997643;
+}
+
+/*ESTILOS SUB MENU DROPDOWN*/

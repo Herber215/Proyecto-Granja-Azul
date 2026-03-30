@@ -1,0 +1,63 @@
+.contenedorprincipal{
+	width: 100%;
+	height: 520px;
+	background-color: #EFEFEF;
+	margin-top: 250px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+/*ESTILOS CUADRO*/
+
+.cuadro{
+	width: 35%;
+	height: 320px;
+	background-color: #DBE8F0;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	position: relative;/*Esta propiedad nos va servir de referencia para mover sus elementos dentro de este espacio, para ello una vez...*/
+}						/*...que actives position relative aqui luego debes poner position absolute en el elemento que esté en este...*/
+						/*...contenedor para que se mueva libremente esta propiedad viene a ser como display flex que activa algo*/
+/*ESTILOS FLOR*/
+
+.flor{
+	width: 70px;
+	height: 70px;
+	/*background-color: pink;*/
+	position: absolute;/*Esta propiedad ya funciona una vez que has activado position relative en el contenedor padre y con esto ya...*/
+	top: -35px;			/*...este elemento sale del flujo normal(ya no ocupa su espacio) y se posiciona libremente donde quieras...*/
+}						/*...ya solo lo mueves con top, left o right*/
+
+.flor img{
+	width: 100%;
+	height: 100%;
+}
+
+/*ESTILOS BOTONES*/
+
+.botones{
+	width: 300px;
+	height: 170px;
+	/*background-color: yellow;*/
+	margin-top: 30px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.btn-carta{
+	background-color: rgba(0, 51, 108, 1);
+	color: white;
+	font-size: 17px;
+	height: 45px;
+	padding: 7px 20px;
+	text-decoration: none;
+	transition: background-color 0.5s ease;
+}
+
+.btn-carta:hover{
+	background-color: #A1A6A4;
+}
