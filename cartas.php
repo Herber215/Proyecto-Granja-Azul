@@ -17,9 +17,10 @@ include('encabezado.php');
 		<aside class="cuadro">
 			<aside class="flor"><img src="IMAGENES/IMGNOSOTROS/flor.avif"></aside>
 			<aside class="botones">
-				<a href="subcartas.php" class="btn-carta">CARTA SAN ISIDRO - EL POLO</a><br>
-				<a href="PDFS/cartagranjaazulsantaclara.pdf" target="_blank" class="btn-carta">CARTA SANTA CLARA</a><br>
-				<a href="PDFS/cartagranjaazulasia.pdf" target="_blank" class="btn-carta">CARTA KM40 - ASIA</a>
+				<a href="cartaSanIsidro.php" class="btn-carta">CARTA SAN ISIDRO - EL POLO</a><br>
+				<!--<a href="subcartas.php" class="btn-carta">CARTA SAN ISIDRO - EL POLO</a><br>-->
+				<a href="cartaSantaClara.php" class="btn-carta">CARTA SANTA CLARA</a><br>
+				<a href="cartaAsia.php" class="btn-carta">CARTA KM40 - ASIA</a>
 			</aside>
 		</aside>
 	</section>
