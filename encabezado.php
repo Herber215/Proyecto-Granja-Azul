@@ -38,6 +38,7 @@
 					<li class="listamenu"> <a href="delivery.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'delivery.php' ? 'active' : ''; ?>">DELIVERY</a></li>
 					<li class="listamenu"> <a href="locales.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'locales.php' ? 'active' : ''; ?>">LOCALES</a></li>
 					<li class="listamenu"> <a href="contacto.php" class="<?php echo basename($_SERVER['PHP_SELF']) == 'contacto.php' ? 'active' : ''; ?>">CONTACTO</a></li>
+					<li class="listamenu"> <a href="login.php" target="_blank" class="<?php echo basename($_SERVER['PHP_SELF']) == 'login.php' ? 'active' : ''; ?>">LOGIN</a></li>
 				</ul>
 			</section>
 		</nav>

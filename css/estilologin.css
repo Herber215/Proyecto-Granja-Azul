@@ -1,0 +1,111 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+
+.contenedorprincipal{
+	width: 100%;
+	height: 100vh;
+	background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(../IMAGENES/IMGLOGIN/fondo2.jpeg);
+	background-position: center;
+	background-size: cover;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.login-card{
+	width: 60%;
+	height: 500px;
+	/*background-color: rgba(0, 51, 108, 1);*/
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 150px;
+}
+
+.login-logo img{
+	width: 300px;
+	height: 300px;
+	border-radius: 50%;
+}
+/*
+div{
+	width: 100%;
+	height: 700px;
+	background-color: whitesmoke;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}*/
+
+form{
+	width: 40%;
+	height: 100%;
+	background-color: rgba(255, 255, 255, 0.1);
+	backdrop-filter: blur(10px);
+	border-radius: 20px;
+	border: 1px solid white;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+	color: white;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 15px;
+}
+
+.titulo-login{
+	color: rgba(0, 51, 108, 1);
+	font-size: 30px;
+	font-weight: 600;
+}
+
+.hojas{
+	display: flex;
+	justify-content: center;
+}
+
+.hojas img{
+	width: 90%;
+	height: 100%;
+}
+
+.cont-form{
+	width: 250px;
+	height: 250px;
+	/*background-color: greenyellow;*/
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.elemento{
+	/*background-color: yellow;*/
+	margin-top: 10px;
+}
+
+.linea{
+	width: 100%;
+    height: 30px;
+    background-color: transparent;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid #CBCBCB;
+    outline: none;/*Outline means contorno el cual es el marco que aparece cuando interactuas con elementos este none lo elimina*/
+    color: white;
+}
+
+.btn1{
+	width: 250px;
+	height: 45px;
+	background: rgba(0, 51, 108, 1);
+	border: none;
+	border-radius: 55px;
+	color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 40px;
+}

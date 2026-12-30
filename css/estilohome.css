@@ -1,0 +1,79 @@
+body{
+    font-family: Arial;
+    padding: 20px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table tr th{
+    background: #474E60;
+    color: white;
+    text-align: center;
+    border: none;
+    padding: 10px;
+}
+
+table tr td{
+    border: none;
+    border-bottom: 1px solid #E9EAEE;
+    padding: 10px;
+    text-align: center;
+}
+
+table tr td:nth-child(4),
+table tr th:nth-child(4){
+    max-width: 500px;
+    word-wrap: break-word;
+    white-space: normal;
+}
+
+tr:nth-child(even){
+    background: #f7f4f4;
+}
+
+tr:nth-child(odd){
+    background: #ffffff;
+}
+
+img{
+    width: 80px;
+}
+
+.btn{
+    padding: 8px 15px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-editar{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 5px;
+    background-color: #ffc107;
+    color: black;
+    padding: 0 12px;
+    text-decoration: none;
+    gap: 5px;
+}
+
+.btn-eliminar{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    font-size: 12px;
+    border-radius: 5px;
+    background-color: #dc3545;
+    color: black;
+    padding: 0 12px;
+    text-decoration: none;
+    gap: 5px;
+}
